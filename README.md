@@ -132,7 +132,23 @@ server/
 
 ## Screenshots
 
-(Add screenshots of the main pages here: login, users list, map, add user)
+### Home Page
+![Home Page](images/home.png)
+
+### login Page
+![Login Page](images/login.png)
+
+### Map Page
+![Map Page](images/map.png)
+
+### Map1 Page
+![Map1 Page](images/map1.png)
+
+### addUser page
+![addUser page](images/addUser.png)
+
+### search page
+![search page](images/search.png)
 
 ## Database Configuration
 
